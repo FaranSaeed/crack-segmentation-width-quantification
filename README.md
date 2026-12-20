@@ -87,10 +87,9 @@ cd crack-segmentation-width-quantification
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Download the model weights (93 MB)
-#    Get best_crack_model.pth from the Releases page:
-#    https://github.com/FaranSaeed/crack-segmentation-width-quantification/releases
-#    and save it as weights/best_crack_model.pth
+# 3. Download the model weights (93 MB) into weights/
+mkdir weights
+curl -L -o weights/best_crack_model.pth https://github.com/FaranSaeed/crack-segmentation-width-quantification/releases/download/v1.0/best_crack_model.pth
 
 # 4. Launch the app
 streamlit run src/app.py
