@@ -1,0 +1,42 @@
+# ---- Data (never upload; link it in the README) ----
+data/
+dataset/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# ---- Model weights (use GitHub Releases / Hugging Face) ----
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+weights/
+checkpoints/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Jupyter / Colab ----
+.ipynb_checkpoints/
+
+# ---- Secrets & local config ----
+.env
+*.env
+secrets.toml
+.streamlit/secrets.toml
+kaggle.json
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

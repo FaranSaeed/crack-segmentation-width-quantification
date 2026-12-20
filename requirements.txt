@@ -1,0 +1,12 @@
+torch
+torchvision
+segmentation-models-pytorch
+scikit-image
+scipy
+numpy
+opencv-python
+Pillow
+matplotlib
+streamlit
+scikit-learn
+pandas
